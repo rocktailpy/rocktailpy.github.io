@@ -1,0 +1,204 @@
+/* ===== ESTILO GENERAL ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #111;
+  color: #eee;
+  line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #000;
+  border-bottom: 2px solid #39ff14;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo img {
+  height: 60px;
+  width: auto;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: #eee;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #39ff14;
+}
+
+/* ===== HERO ===== */
+.hero {
+  height: 90vh;
+  background: url('https://images.unsplash.com/photo-1598387846889-cd3eebcd1e5b') center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-top: 2rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #39ff14;
+  font-family: 'Rock Salt', cursive;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.5rem;
+  background: #FF1493; /* rosado del vaso */
+  color: #000;
+  font-weight: bold;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #fff;
+}
+
+/* ===== NOSOTROS ===== */
+.nosotros {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.nosotros h2 {
+  font-family: 'Rock Salt', cursive;
+  font-size: 2.5rem;
+  color: #FF1493; /* rosado del vaso */
+  margin-bottom: 1.5rem;
+  text-shadow: 0 0 8px #39ff14; /* brillo neón verde */
+}
+
+.nosotros p {
+  max-width: 900px;
+  margin: 0 auto 1.2rem auto;
+  text-align: justify;
+  line-height: 1.8;
+  font-size: 1.1rem;
+  color: #ddd;
+}
+
+/* ===== CALENDARIO ===== */
+.calendario {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.eventos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.evento {
+  background: #222;
+  padding: 1rem;
+  border-left: 4px solid #39ff14;
+  width: 250px;
+  text-align: left;
+}
+
+/* ===== OPINIONES ===== */
+.opiniones {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 400px;
+  margin: auto;
+}
+
+input, textarea {
+  padding: 0.8rem;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  padding: 0.8rem;
+  background: #39ff14;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: #000;
+  border-top: 1px solid #222;
+}
+
+.redes a {
+  color: #39ff14;
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+
+.redes a:hover {
+  color: #fff;
+}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .eventos {
+    flex-direction: column;
+    align-items: center;
+  }
+}

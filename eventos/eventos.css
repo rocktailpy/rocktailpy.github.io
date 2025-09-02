@@ -1,0 +1,128 @@
+/* ===== BASE ===== */
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #111;
+  color: #eee;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== HEADER ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #000;
+  border-bottom: 2px solid #ffcc00;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo img {
+  height: 60px;
+  width: auto;
+  display: block;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #eee;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: color 0.3s, text-shadow 0.3s;
+}
+
+nav a:hover {
+  color: #39ff14;
+  text-shadow: 0 0 8px #39ff14;
+}
+
+/* ===== EVENTOS ===== */
+.calendario {
+  padding: 4rem 2rem;
+  text-align: center;
+  background: #000;
+  min-height: 80vh;
+}
+
+.calendario h2 {
+  font-family: 'Rock Salt', cursive;
+  font-size: 2.5rem;
+  color: #39ff14;
+  margin-bottom: 2rem;
+}
+
+.eventos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.evento {
+  background: #111;
+  padding: 1.5rem;
+  border-left: 5px solid #39ff14;
+  border-radius: 8px;
+  width: 260px;
+  text-align: left;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.evento h3 {
+  margin: 0 0 0.5rem 0;
+  color: #39ff14;
+  font-size: 1.2rem;
+}
+
+.evento p {
+  margin: 0;
+  font-size: 1rem;
+  color: #ccc;
+}
+
+.evento:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #39ff14;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: #000;
+  border-top: 1px solid #222;
+}
+
+footer .redes a {
+  color: #39ff14;
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+
+footer .redes a:hover {
+  color: #fff;
+}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .eventos {
+    flex-direction: column;
+    align-items: center;
+  }
+}
